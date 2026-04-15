@@ -1,0 +1,20 @@
+{
+  "name": "mock-main",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "libs/*"
+  ],
+  "scripts": {
+    "dev:landing": "npm run dev --workspace=apps/landing-page",
+    "dev:admin": "npm run dev --workspace=apps/admin",
+    "dev:backend": "npm run start:dev --workspace=apps/backend",
+    "build:landing": "npm run build --workspace=apps/landing-page",
+    "build:admin": "npm run build --workspace=apps/admin",
+    "build:backend": "npm run build --workspace=apps/backend"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
